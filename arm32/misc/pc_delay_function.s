@@ -43,4 +43,4 @@ exit_no_button_press:
 	mov r0, #0		// return 0 if no button press and delay loop is completed
 
 exit_button_press:		// if we branch with the beq inst. above, r0 will already have value of 1
-	push {r4,r5,r6,pc}	// restore r4, r5, r6, and exit function
+	pop {r4,r5,r6,pc}	// restore r4, r5, r6, and exit function - bug fix: 12/02/26
